@@ -1,0 +1,10 @@
+Las metodologías ágiles, la automatización y herramientas como Telegram transforman radicalmente la
+participación ciudadana al sustituir la burocracia por dinamismo. El enfoque ágil permite dividir 
+los grandes proyectos comunitarios en pequeñas tareas iterativas, facilitando que los ciudadanos 
+vean resultados a corto plazo y se mantengan motivados. Por su parte, la automatización gestiona el
+trabajo pesado e invisible: mediante bots, se pueden clasificar propuestas, enviar recordatorios de
+votaciones y recopilar datos masivos sin saturar a los organizadores. Finalmente, Telegram actúa 
+como el sistema nervioso del proceso; sus canales y supergrupos difunden información al instante, 
+rompiendo las barreras de comunicación tradicionales. Al integrar este ecosistema tecnológico, se 
+crea un entorno transparente, accesible y de respuesta rápida, donde el ciudadano pasa de ser un 
+espectador pasivo a un colaborador eficiente en la toma de decisiones de su entorno.

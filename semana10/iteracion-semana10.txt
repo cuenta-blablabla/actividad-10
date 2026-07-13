@@ -1,0 +1,7 @@
+Haría primero las tareas de mayor prioridad, que son las más importantes porque completarlas
+garantizaría una mejora inmediata del sistema.
+
+Que una tarea esté completada significa que cumple con varios criterios, entre ellos:
+Funciona.
+Fue probada.
+Quedó registrada en Git.
